@@ -4,6 +4,10 @@
 바운딩 박스와 신뢰도를 그린 결과 이미지를 다시 회신하는 흐름을 설명하는
 약 1분 길이의 한국어 Manim 영상입니다.
 
+[**완성 영상 보기 · 1080p MP4**](output/arduino_q_telegram_person_detection_1080p.mp4)
+
+[![Arduino Q와 텔레그램을 이용한 사람 탐지 설명 영상 미리보기](output/thumbnail.png)](output/arduino_q_telegram_person_detection_1080p.mp4)
+
 ## 구성
 
 - `arduino_q_flow.py`: 전체 애니메이션 소스
@@ -33,4 +37,3 @@ for file in narration/*.txt; do
   say -v Yuna -r 185 -f "$file" -o "${file%.txt}.aiff"
 done
 ```
-
